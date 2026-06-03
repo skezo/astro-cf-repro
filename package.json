@@ -1,0 +1,7 @@
+{
+  "name": "astro-cf-repro",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": { "build": "astro build" },
+  "dependencies": { "astro": "6.4.3", "@astrojs/cloudflare": "13.6.1" }
+}
