@@ -1,0 +1,9 @@
+{
+  "name": "cache-enabled-clobber-repro",
+  "compatibility_date": "2026-04-15",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Explicit opt-out. The build flips this back to { "enabled": true }
+  // in dist/server/wrangler.json.
+  "cache": { "enabled": false },
+}

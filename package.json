@@ -1,0 +1,13 @@
+{
+  "name": "astro-cf-cache-enabled-clobber",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "show": "node -e \"console.log('emitted cache config:', JSON.parse(require('fs').readFileSync('dist/server/wrangler.json','utf8')).cache)\""
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^14.1.2",
+    "astro": "^7.0.7"
+  }
+}
