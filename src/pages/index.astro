@@ -1,0 +1,8 @@
+---
+// A long expression that Prettier wraps so `import.meta` opens its own line.
+const assetBase =
+  import.meta.env.BASE_URL.replace(/\/$/, "") + "/assets/some-long-asset-dir";
+const label = "repro";
+---
+
+<html lang="en"><head><title>{label}</title></head><body>{assetBase}</body></html>

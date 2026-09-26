@@ -1,0 +1,5 @@
+{
+  "name": "frontmatter-import-meta-scan-repro",
+  "compatibility_date": "2026-09-20",
+  "compatibility_flags": ["nodejs_compat"],
+}

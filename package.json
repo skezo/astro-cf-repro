@@ -1,0 +1,13 @@
+{
+  "name": "astro-cf-frontmatter-import-meta-scan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "wrapped": "node wrapped.mjs"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "14.3.3",
+    "astro": "7.3.5"
+  }
+}
